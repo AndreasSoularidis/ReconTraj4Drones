@@ -38,7 +38,7 @@ Interactive visualization of trajectories enables the users to visualize the enr
 ![stops_visualization](https://user-images.githubusercontent.com/20847732/210005761-ee79a717-08e7-48cd-b764-d706d56c9be2.PNG)
 
 # Trajectory Semantic Annotation and Semantic Analytics
-To ensure a high-level formalism we use the ontological approach. Particularly, we use the Onto4Drone ontology (https://github.com/KotisK/onto4drone) which has been developed in our laboratory. To incorporate ontologies and work with RDF we use the owlready2 library of python. The exported data in RDF format can be used for further analysis in third-party software like Protege. However, the ReconTraj4Drones framework enables the user to execute Semantic Trajectory Analytics using SPARQL queries. This functionality is provided by the owlready2 library as well.
+To ensure a high-level formalism we use the ontological approach. Particularly, we use the Onto4Drone ontology (https://i-lab.aegean.gr/kotis/Ontologies/Onto4drone/index.html) which has been developed in our laboratory. To incorporate ontologies and work with RDF we use the owlready2 library of python. The exported data in RDF format can be used for further analysis in third-party software like Protege. However, the ReconTraj4Drones framework enables the user to execute Semantic Trajectory Analytics using SPARQL queries. This functionality is provided by the owlready2 library as well.
 
 ![semantic annotation](https://user-images.githubusercontent.com/20847732/210006013-ef93f27d-4855-48db-802f-a551b05e4dda.PNG)
 
